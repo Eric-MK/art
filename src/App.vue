@@ -73,6 +73,17 @@ const artworks = ref([
     image: '/images/art/s-s-s.jpeg',
     alt: 'S.S.S — acrylic on woodwork, 2020'
   },
+  {
+    id: 7,
+    title: 'Untitled XX',
+    category: 'Portraits',
+    medium: 'Acrylic on canvas',
+    size: '85 × 55 · 2026',
+    price: 70000,
+    status: 'Available',
+    image: '/images/art/untitled-xx.jpeg',
+    alt: 'Untitled XX — acrylic on canvas artwork'
+  },
 ])
 
 const filters = ['All works', 'Portraits', 'Studies']
