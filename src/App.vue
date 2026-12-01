@@ -84,6 +84,28 @@ const artworks = ref([
     image: '/images/art/untitled-xx.jpeg',
     alt: 'Untitled XX — acrylic on canvas artwork'
   },
+  {
+    id: 8,
+    title: 'Anxam',
+    category: 'Portraits',
+    medium: 'Acrylic on canvas',
+    size: '80 × 80 · 2026',
+    price: 88000,
+    status: 'Available',
+    image: '/images/art/anxam.jpeg',
+    alt: 'Anxam — acrylic on canvas artwork'
+  },
+  {
+    id: 9,
+    title: 'Pistons',
+    category: 'Portraits',
+    medium: 'Acrylic on canvas & metal spare parts',
+    size: '75 × 58 · 2021',
+    price: 80000,
+    status: 'Sold',
+    image: '/images/art/pistons.jpeg',
+    alt: 'Pistons — acrylic on canvas with metal spare parts artwork'
+  },
 ])
 
 const filters = ['All works', 'Portraits', 'Studies']
